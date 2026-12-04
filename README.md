@@ -2,7 +2,7 @@
 
 ![Maho Commerce](https://img.shields.io/badge/Maho_Commerce-module-orange)
 ![License](https://img.shields.io/badge/license-OSL--3.0-blue)
-![PHP](https://img.shields.io/badge/php-%3E%3D8.3-8892BF)
+![PHP](https://img.shields.io/badge/php-%3E%3D8.5.1-8892BF)
 ![PHPStan Level](https://img.shields.io/badge/PHPStan-level%208-brightgreen)
 
 **Italian fiscal fields for Maho Commerce addresses and checkout.** Adds a private/company customer type selector together with Codice Fiscale, PEC email and SdI code to the customer address book and the checkout billing form, with country-aware visibility, required-field marking and format validation. Built for Italian stores that need electronic invoicing data, for [Maho Commerce](https://mahocommerce.com).
@@ -19,8 +19,8 @@
 
 ## Requirements
 
-- PHP >= 8.3
-- Maho Commerce
+- PHP >= 8.5.1
+- Maho Commerce 26.11 or later. For Maho 26.9.x, stay on module release 1.0.1.
 
 ## Installation
 

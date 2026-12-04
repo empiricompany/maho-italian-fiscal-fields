@@ -15,11 +15,11 @@ jobs:
 
             - uses: shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240  # 2.37.2
               with:
-                  php-version: '8.3'
+                  php-version: '8.5'
                   extensions: pdo_sqlite, soap
 
             - name: Install dependencies
-              run: composer install --no-interaction --no-progress
+              run: composer update --with 'mahocommerce/maho:^26.11' --no-interaction --no-progress
 
             - name: PHPUnit (bootstrap only)
               run: composer test

@@ -3,25 +3,27 @@
     "description": "Adds Italian fiscal fields (codice fiscale, email PEC, codice SdI) and a private/company selector to customer addresses and checkout billing.",
     "license": "OSL-3.0",
     "type": "maho-module",
+    "minimum-stability": "beta",
+    "prefer-stable": true,
     "require": {
-        "php": ">=8.3"
+        "php": ">=8.5.1"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "*",
         "mahocommerce/maho": "*",
         "mahocommerce/maho-phpstan-plugin": "*",
-        "phpstan/phpstan": "*",
+        "phpstan/phpstan": "~2.3.0",
         "phpstan/phpstan-deprecation-rules": "*",
         "phpstan/phpstan-strict-rules": "*",
         "phpunit/phpunit": "^11.5",
-        "rector/rector": "*"
+        "rector/rector": "^2.8.3"
     },
     "config": {
         "allow-plugins": {
             "mahocommerce/maho-composer-plugin": true
         },
         "platform": {
-            "php": "8.3"
+            "php": "8.5.1"
         }
     },
     "scripts": {
