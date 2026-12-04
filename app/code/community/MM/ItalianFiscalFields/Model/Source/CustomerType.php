@@ -14,10 +14,12 @@ class MM_ItalianFiscalFields_Model_Source_CustomerType extends Mage_Eav_Model_En
     public const TYPE_COMPANY = 'company';
 
     /**
+     * Customer type is a fixed list; the EAV table source flags do not apply.
+     *
      * @return array<int, array{value: string, label: string}>
      */
     #[\Override]
-    public function getAllOptions(): array
+    public function getAllOptions(bool $withEmpty = true, bool $defaultValues = false): array
     {
         return $this->toOptionArray();
     }
