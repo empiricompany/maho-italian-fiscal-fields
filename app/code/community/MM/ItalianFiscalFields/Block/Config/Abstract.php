@@ -8,6 +8,8 @@
 
 declare(strict_types=1);
 
+use Maho\DataObject;
+
 /**
  * Base block for the PHP→JS bridge of address-fields.js.
  *
@@ -60,7 +62,7 @@ abstract class MM_ItalianFiscalFields_Block_Config_Abstract extends Mage_Core_Bl
      * Customer address edit form registers "current_address"; the onepage
      * checkout exposes the quote billing address.
      */
-    private function getCurrentAddress(): ?Varien_Object
+    private function getCurrentAddress(): ?DataObject
     {
         /** @var Mage_Customer_Model_Address|null $address */
         $address = Mage::registry('current_address');
